@@ -58,7 +58,9 @@ fitpulse/
 ## 2. Exact Terminal Commands to Run Locally
 
 ### Option A: Run Both Concurrently (Recommended)
+
 From the root directory:
+
 ```bash
 # 1. Install root dependencies (once)
 npm install
@@ -72,18 +74,22 @@ npm run dev
 ### Option B: Run Services Individually
 
 #### 1. Start the Backend API Server
+
 ```bash
 cd backend
 npm run dev
 ```
+
 > The API server will start on `http://localhost:5000` with hot-reloading.  
 > Health check: `http://localhost:5000/api/health`
 
 #### 2. Start the Frontend Client
+
 ```bash
 cd frontend
 npm run dev
 ```
+
 > The Vite development server will start on `http://localhost:5173`.  
 > API requests to `/api` are automatically proxied to the backend at `http://localhost:5000`.
 
@@ -114,14 +120,15 @@ npm test
 
 ## 3. Pre-Seeded Default Accounts
 
-| Role | Email Address | Password | Permissions & Features |
-| :--- | :--- | :--- | :--- |
-| **Athlete** | `sarah@fitpulse.com` | `User123!` | Workout logging, 3D anatomical avatar, progress analytics |
-| **Administrator** | `admin@fitpulse.com` | `Admin123!` | System dashboard, user management, content moderation |
+| Role              | Email Address        | Password    | Permissions & Features                                    |
+| :---------------- | :------------------- | :---------- | :-------------------------------------------------------- |
+| **Athlete**       | `sarah@fitpulse.com` | `User123!`  | Workout logging, 3D anatomical avatar, progress analytics |
+| **Administrator** | `admin@fitpulse.com` | `Admin123!` | System dashboard, user management, content moderation     |
 
 ---
 
 ## 4. Port Reference
+
 - **Frontend Web App**: `http://localhost:5173`
 - **Backend REST API**: `http://localhost:5000`
-- **Spring Boot Service** *(optional)*: `http://localhost:8080`
+- **Spring Boot Service** _(optional)_: `http://localhost:8080`
